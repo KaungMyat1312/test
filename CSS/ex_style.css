@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.nav_bar {
+    width: 100%;
+    height: 100px;
+    box-shadow: 10px 0 7px rgb(255, 0, 0);
+    background-color: blue;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav_link {
+    min-width: 500px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    color: red;
+    width: 100px;
+    aspect-ratio: 1/1;
+}
+
+.logo img {
+    width: 100%;
+    border-radius: 30%;
+}
+
+.nav_item {
+    list-style-type: none;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.nav_item:hover {
+    background-color: #ac1414;
+}
+
+.nav_item a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: gold;
+}
+
+.icons {
+    display: flex;
+    gap: 20px;
+    color: gold;
+}
+
+.icon {
+    border: 2px solid gold;
+    border-radius: 50%;
+    padding: 20px;
+}
+
+.main_container {
+    background-color: red;
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+.main_item {
+    background-color: blue;
+    width: 100%;
+    height: 500px;
+}
+
+.main_item img {
+    width: 100%;
+    height: 500px;
+}
+
+.fotter_container {
+    background-color: blue;
+    display: flex;
+    width: 100%;
+    height: 100px;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.fotter_head {
+    min-width: 500px;
+    display: flex;
+}
+
+.fotter_item {
+    list-style-type: none;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.fotter_item:hover {
+    background-color: #b92727;
+}
+
+.fotter_item a {
+    text-decoration: none;
+    color: gold;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.fotter_item i {
+    color: gold;
+}
+
+.fotter_bottom {
+    width: 100%;
+    color: gold;
+    background-color: blue;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    padding: 20px 0;
+}

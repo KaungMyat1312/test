@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.swiper {
+    width: 100%;
+}
+
+.swiper-slide img {
+    width: 100%;
+}
+
+.nav_bar {
+    width: 100%;
+    height: 100px;
+    box-shadow: 10px 0 7px rgba(251, 255, 0, 0.927);
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav_link {
+    min-width: 500px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    color: gold;
+    width: 100px;
+    aspect-ratio: 1/1;
+}
+
+.logo img {
+    width: 100%;
+}
+
+.nav_item {
+    list-style-type: none;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.nav_item:hover {
+    background-color: goldenrod;
+}
+
+.nav_item a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: yellow;
+}
+
+.icons {
+    display: flex;
+    gap: 20px;
+    color: gold;
+}
+
+.icon {
+    border: 2px solid yellow;
+    border-radius: 50%;
+    padding: 20px;
+}
+
+.fotter_bar {
+    width: 100%;
+    background-color: blanchedalmond;
+    display: flex;
+    flex-direction: column;
+}
+
+.fotter_top {
+    width: 100%;
+    background-color: black;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    padding: 20px 0;
+}
+
+.fotter_link {
+    list-style-type: none;
+    line-height: 30px;
+}
+
+.fotter_item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: yellow;
+}
+
+.fotter_bottom {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: black;
+    color: yellow;
+    justify-content: center;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    padding: 10px;
+    gap: 10px;
+}
+
+.product {
+    width: 100%;
+    aspect-ratio: 1/1;
+    /* background-color: bisque; */
+    border-radius: 10px;
+    border: #1a1a5b 2px solid;
+}
+
+.product .image {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    /*relative=parent , absolute=child  relative ပေါမူတည်ပြီး absolute ကပြောင်းလဲ */
+}
+
+.image img {
+    width: 100%;
+}
+
+.badge {
+    background-color: green;
+    color: white;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    padding: 5px 10px;
+}
+
+.data {
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.data i {
+    border-radius: 50%;
+    font-size: 1.5rem;
+    padding: 15px;
+    border: 2px solid gold;
+    position: absolute;
+    right: 10px;
+    color: red;
+    top: 10px;
+}
+
+form {
+    max-width: 600px;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin: 50px auto;
+    padding: 10px;
+}
+
+.row {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.row.two_columns {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.row.three_columns {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.sumbit_btn {
+    background: rgb(71, 127, 71);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+}
